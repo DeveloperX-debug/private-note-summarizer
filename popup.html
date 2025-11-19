@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Note Summarizer</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Note Summarizer</h1>
+            <div class="status-badge" id="statusBadge">Checking AI...</div>
+        </header>
+        
+        <main>
+            <div class="input-group">
+                <textarea id="inputText" placeholder="Paste your text here to summarize..."></textarea>
+            </div>
+            
+            <button id="summarizeBtn" disabled>Summarize</button>
+            
+            <div class="output-group hidden" id="outputGroup">
+                <label>Summary</label>
+                <div id="summaryOutput" class="summary-box"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Powered by Chrome Built-in AI</p>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
